@@ -1,0 +1,1 @@
+# ●	Weight & Size: It is essential to note the weight and size of a hair dryer as these are handheld appliances and need to be light enough in your hands. Bulky and heavy weight hair dryers will make it more difficult by giving you a hand cramp. Buy a small, foldable hair dryer that you can fit in your bag.
